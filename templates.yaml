@@ -1,6 +1,6 @@
 # QRun Templates Hub
 # This file lists all available project templates for qctl qqq init
-
+---
 version: "1.0"
 registry: https://github.com/QRun-IO
 
